@@ -16,6 +16,7 @@ nvim/
     │   ├── keymaps.lua
     │   └── options.lua
     └── plugins/
+        ├── autopairs.lua
         ├── colorscheme.lua
         ├── completion.lua
         ├── dashboard.lua
