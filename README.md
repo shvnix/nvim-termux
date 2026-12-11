@@ -131,6 +131,7 @@ On the first launch, `lazy.nvim` will automatically install the configured plugi
 
 | Plugin Configuration | Purpose |
 | -------------------- | ------- |
+| `autopairs.lua` | Automatically closes brackets, parentheses, braces, and quotes |
 | `colorscheme.lua` | Color scheme and editor appearance |
 | `completion.lua` | Code completion |
 | `dashboard.lua` | Startup dashboard |
